@@ -41,8 +41,8 @@
   </licenses>
   
   <scm>
-    <connection>scm:git:git@github.com:phax/en16931-tools.git</connection>
-    <developerConnection>scm:git:git@github.com:phax/en16931-tools.git</developerConnection>
+    <connection>scm:git:https://github.com/phax/en16931-tools.git</connection>
+    <developerConnection>scm:git:https://github.com/phax/en16931-tools.git</developerConnection>
     <url>https://github.com/phax/en16931-tools</url>
     <tag>HEAD</tag>
   </scm>
